@@ -28,8 +28,8 @@
   - **Slot A（`slot 0`）**：日常使用的 Android / HyperOS
   - **Slot B（`slot 1`）**：已刷入 HackiOS UEFI 双启动菜单（`boot_b`）
 - **配套仓库**：
-  - `HackiOS-UEFI-venus`：小米 11 UEFI 引导器与双启动菜单
-  - `HackiOS-venus-darwin`：小米 11 HackiOS / Darwin 内核与用户态移植
+  - [`HackiOS-UEFI-venus`](https://github.com/crrc123321/HackiOS-UEFI-venus)：小米 11 底层 Mu-Silicium UEFI 补丁与构建仓库
+  - [`HackiOS-venus-darwin`](https://github.com/crrc123321/HackiOS-venus-darwin)：小米 11 HackiOS / Darwin 内核、驱动、用户态与图形双启动菜单
 
 ## 局限性与注意事项
 
