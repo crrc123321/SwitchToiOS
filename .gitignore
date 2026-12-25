@@ -1,0 +1,17 @@
+# Build outputs
+build/
+*.apk
+*.idsig
+
+# Signing keys (NEVER commit private keys)
+*.jks
+*.keystore
+*.p12
+
+# Local third-party dex tool binary
+tools/dx.jar
+
+# OS / editor noise
+.DS_Store
+*.swp
+*~
